@@ -16,4 +16,4 @@ a: no they’re just macros
 q: can i request a level  
 a: yes open an issue
 
-<img width="974" height="821" alt="08edf40d349f36faef9339a52b456a8f" src="https://github.com/user-attachments/assets/6f393c52-4cc1-40b2-bebd-dab066349cf1" />
+<img width="374" height="221" alt="08edf40d349f36faef9339a52b456a8f" src="https://github.com/user-attachments/assets/6f393c52-4cc1-40b2-bebd-dab066349cf1" />
