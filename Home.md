@@ -20,56 +20,109 @@ a: yes open an issue
 
 # Level List (Outdated)
 A Bizarre Phantasm
+
 ABEL
+
 ATOMIC CANNON Mk III
+
 Abyss of Darkness
+
 Acheron
+
 Acu
+
 Aerial Gleam
+
 Aftermath
+
 Akashic Records
+
 Allegiance
+
 Amalgam
+
 Amethyst
+
 Anathema
+
 Aquatic Auroras
+
 Arctic Lights
+
 Artificial Ascent
+
 Ascent
+
 Ashley Wave Trials
+
 Astral Divinity
+
 Avernus
+
 Axinie
+
 Axiom Asterism
+
 Azurite (Sillow)
+
 Azurite (royen)
+
 Balengu Vortex
+
 Bass Cave
+
 Berserk
+
 Bete Noire
+
 Bitcrusher
+
 Bloodbath
+
 Bloodlust
+
 Boobawamba
+
 Britney No Sclears
+
 Calculator Core
+
 Cataclysm
+
 Chil
+
 ChromaCave
+
 Citra
+
 Combustion
+
 Conical Depression
+
 Corrodere
+
 Cyclone
+
 Flamewall
+
 Kenos
+
 Limbo
+
 Orbit
+
 Ouroboros
+
 Sakupen Circles
+
 Slaughter House
+
 Sonic Wave Rebirth
+
 Sonic Wave
+
 Thinking Space II
+
 Thinking Space
+
 
