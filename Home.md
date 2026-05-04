@@ -18,7 +18,7 @@ a: no they’re just macros
 q: can i request a level  
 a: yes open an issue
 
-#Level List (Outdated)
+# Level List (Outdated)
 A Bizarre Phantasm
 ABEL
 ATOMIC CANNON Mk III
